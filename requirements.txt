@@ -1,0 +1,9 @@
+pyspark==4.3.0
+pandas==3.0.5
+pyarrow==26.0.1
+anndata==0.13.4
+scipy==1.18.1
+numpy==2.5.3
+tabulate==0.10.0
+requests==2.34.2
+pytest==9.1.1
