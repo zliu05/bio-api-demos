@@ -64,12 +64,3 @@ Rscript geo/geo_demo.R
 The first run installs `GEOquery` from Bioconductor if needed. Downloaded files go to
 `geo_cache/` and tables to `output/`. Change `accession` at the top of the script to use
 a different series.
-
-## Status
-
-- **SQL and Spark demos:** run and tested (15 tests passing) with Python 3.13, Java 21 and
-  PySpark 4.3.
-- **`pubmed_test.py`:** compiles but has not been run end to end, because the environment
-  used to prepare this repo had no access to NCBI.
-- **`geo_demo.R`:** has **not been run**. Expect to adjust small details, such as whether
-  the chosen accession has a series matrix file.
