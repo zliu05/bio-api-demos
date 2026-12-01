@@ -1,0 +1,6 @@
+geo_cache/
+output/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
